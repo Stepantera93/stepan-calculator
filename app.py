@@ -6,5 +6,7 @@ if op == '+':
     print("Result:", a + b)
 elif op == '-':
     print("Result:", a - b)
+elif op == '*':
+    print("Result:", a * b)
 else:
     print("Unknown operation")
